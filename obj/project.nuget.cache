@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "1WM5UBZBSbI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\nivbu\\Source\\Repos\\GameConsole1\\GameConsole\\GameConsole.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\nivbu\\.nuget\\packages\\towel\\1.0.40\\towel.1.0.40.nupkg.sha512"
+  ],
+  "logs": []
+}
